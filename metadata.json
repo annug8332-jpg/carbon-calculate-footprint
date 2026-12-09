@@ -1,0 +1,6 @@
+{
+  "name": "EcoTrack Campus Carbon Footprint Calculator",
+  "description": "An advanced, transparent carbon footprint calculator for students and campus eco-clubs featuring scenario comparison, methodology documentation, AI sustainability insights, and robust backend integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
